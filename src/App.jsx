@@ -387,7 +387,7 @@ export default function LoveRose() {
         {failed && <p className="fail">This browser has WebGL turned off, so the 3D rose cannot be drawn.</p>}
       </div>
 
-      <h1>I wrote “I Love You” in {LOVE.length} languages, just for you</h1>
+      <h1>I wrote “I Love You” in {LOVE.length} languages, for you</h1>
 
       <div className="code">
         <div className="tab">love.js</div>
